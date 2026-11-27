@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Task 02 - Age Calculator</title>
+</head>
+<body>
+
+    <h1>Age Calculator</h1>
+    <button onclick="calculateAge()">Calculate Age</button>
+    <p id="result"></p>
+
+    <script>
+        function calculateAge() {
+            // 1 & 2. Ask user for birth year using prompt() and store in a variable
+            let birthYearInput = prompt("Please enter your birth year (e.g., 2005):");
+            
+            // Convert string input to an integer
+            let birthYear = parseInt(birthYearInput);
+            let currentYear = 2026;
+
+            // Validate input and calculate age
+            if (!isNaN(birthYear) && birthYear > 1900 && birthYear <= currentYear) {
+                // 3. Calculate age using current year (2026)
+                let age = currentYear - birthYear;
+
+                // 4. Display the calculated age on the webpage
+                document.getElementById("result").innerHTML = "You are <strong>" + age + "</strong> years old.";
+            } else {
+                document.getElementById("result").innerHTML = "Please enter a valid birth year.";
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Task 01 - Student Information</title>
+</head>
+<body>
+
+    <h1 id="heading"></h1>
+    <p id="name"></p>
+    <p id="rollNo"></p>
+    <p id="department"></p>
+    <p id="degree"></p>
+    <p id="semester"></p>
+
+    <script>
+        // 1 & 2. Declare variables and assign appropriate values
+        let studentName = "Muhammad Hassaan Jafar";
+        let rollNumber = "2601598";
+        let department = "Creative Technologies";
+        let degree = "BS Software Engineering Evening";
+        let semester = "1st Semester";
+
+        // 3 & 4. Display student information using innerHTML organized with headings and paragraphs
+        document.getElementById("heading").innerHTML = "Student Profile Information";
+        document.getElementById("name").innerHTML = "<strong>Student Name:</strong> " + studentName;
+        document.getElementById("rollNo").innerHTML = "<strong>Roll Number:</strong> " + rollNumber;
+        document.getElementById("department").innerHTML = "<strong>Department:</strong> " + department;
+        document.getElementById("degree").innerHTML = "<strong>Degree:</strong> " + degree;
+        document.getElementById("semester").innerHTML = "<strong>Semester:</strong> " + semester;
+    </script>
+
+</body>
+</html>

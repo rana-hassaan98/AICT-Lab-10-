@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Task 03 - jQuery Welcome Message</title>
+    <!-- Include jQuery via CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <!-- 1. Display heading -->
+    <h1>Air University</h1>
+
+    <!-- 2. Display initial paragraph -->
+    <p id="message">Welcome to Air University!</p>
+
+    <!-- 3. Create button named Say Goodbye -->
+    <button id="goodbyeBtn">Say Goodbye</button>
+
+    <script>
+        $(document).ready(function() {
+            // 4 & 5. Select paragraph using #id and change text on button click
+            $("#goodbyeBtn").click(function() {
+                $("#message").text("Goodbye! Best wishes for your future.");
+            });
+        });
+    </script>
+
+</body>
+</html>
